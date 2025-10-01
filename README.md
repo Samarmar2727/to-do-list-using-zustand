@@ -40,7 +40,7 @@ This allows selecting multiple state values at once while ensuring components on
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/todo-zustand.git
+git clone https://github.com/Samarmar2727/to-do-list-using-zustand.git
 cd to-do-list-using-zustand
 npm install
 ```
